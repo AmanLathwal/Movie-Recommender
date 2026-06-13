@@ -1,0 +1,5 @@
+*.pdf
+*.class
+bin/
+out/
+build/
